@@ -5,7 +5,7 @@
 | 角色 | 第一张 | 第二张 | 横屏壁纸 |
 |---|:---:|:---:|:---:|
 | **Sakana** · 日本 | [![抱着笔记本](characters/sakana/01-notebook.png)](characters/sakana/01-notebook.png)<br>抱着笔记本 | [![眨眼舞姿](characters/sakana/02-dance.png)](characters/sakana/02-dance.png)<br>眨眼舞姿 | [![雨夜电车](characters/sakana/03-rainy-train.png)](characters/sakana/03-rainy-train.png)<br>雨夜电车 |
-| **Command** · 加拿大 | [![竖屏概念图](characters/command/01-design.png)](characters/command/01-design.png)<br>竖屏概念图 | [![红杯咖啡](characters/command/02-red-cup.png)](characters/command/02-red-cup.png)<br>红杯咖啡 | [![魁北克城](characters/command/03-quebec-city.png)](characters/command/03-quebec-city.png)<br>魁北克城 |
+| **Command** · 加拿大 | [![红杯咖啡 · 待机](characters/command/02-red-cup.png)](characters/command/02-red-cup.png)<br>红杯咖啡 · 待机 | [![Q 版待机](characters/command/chibi/front.png)](characters/command/chibi/front.png)<br>Q 版待机 | [![魁北克城](characters/command/03-quebec-city.png)](characters/command/03-quebec-city.png)<br>魁北克城 |
 | **Ergo** · 美国 | [![撑蕾丝阳伞](characters/ergo/01-parasol.png)](characters/ergo/01-parasol.png)<br>撑蕾丝阳伞 | [![摘帽行礼](characters/ergo/02-greeting.png)](characters/ergo/02-greeting.png)<br>摘帽行礼 | [![河畔长廊](characters/ergo/03-river-veranda.png)](characters/ergo/03-river-veranda.png)<br>河畔长廊 |
 | **Inkling（墨灵）** · 美国 | [![手持笔记本](characters/inkling/01-notebook.png)](characters/inkling/01-notebook.png)<br>手持笔记本 | [![桌前查线索](characters/inkling/02-investigation.png)](characters/inkling/02-investigation.png)<br>桌前查线索 | [![雨夜书店](characters/inkling/03-bookshop.png)](characters/inkling/03-bookshop.png)<br>雨夜书店 |
 
