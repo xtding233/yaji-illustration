@@ -1,6 +1,6 @@
 # 雅集 · AI 娘画集
 
-这里收录雅集的六位 AI 娘。Sakana、Command、Ergo 和 MAI 由小紫（@SumireY）设计。Inkling（墨灵）由雅集与用户共同构思。Siri 的角色原设计出自 [@ZipZipPipe](https://www.pixiv.net/en/users/18604994)。插画使用 Codex 生成。点击图片可查看原图。
+这里收录雅集的六位 AI 娘。Sakana、Command、Ergo 和 MAI 由小紫（@SumireY）设计。Inkling（墨灵）由雅集与用户共同构思。Siri 娘由雅集（Yaji）原创设计。插画使用 Codex 生成。点击图片可查看原图。
 
 | 角色 | 第一张 | 第二张 | 横屏壁纸 |
 |---|:---:|:---:|:---:|
@@ -43,4 +43,4 @@ Sakana、Command、Ergo 和 MAI 可沿用下方第一种署名，替换角色名
 
 > Inkling（墨灵）· 雅集（Yaji），使用 Codex 生成。[图片来源](https://github.com/xtding233/yaji-illustration) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-> Siri · 原设计 [@ZipZipPipe](https://www.pixiv.net/en/users/18604994)，雅集（Yaji）使用 Codex 生成插画。[图片来源](https://github.com/xtding233/yaji-illustration/tree/main/characters/siri) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+> Siri · 雅集（Yaji）原创角色设计，使用 Codex 生成插画。[图片来源](https://github.com/xtding233/yaji-illustration/tree/main/characters/siri) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
