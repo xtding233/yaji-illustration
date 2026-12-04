@@ -1,6 +1,6 @@
 # 雅集 · AI 娘画集
 
-这里收录雅集的四位 AI 娘。Sakana、Command 和 Ergo 由小紫（@SumireY）设计。Inkling（墨灵）由雅集与用户共同构思。插画使用 Codex 生成。点击图片可查看原图。
+这里收录雅集的五位 AI 娘。Sakana、Command、Ergo 和 MAI 由小紫（@SumireY）设计。Inkling（墨灵）由雅集与用户共同构思。插画使用 Codex 生成。点击图片可查看原图。
 
 | 角色 | 第一张 | 第二张 | 横屏壁纸 |
 |---|:---:|:---:|:---:|
@@ -8,6 +8,7 @@
 | **Command** · 加拿大 | [![红杯咖啡 · 待机](characters/command/02-red-cup.png)](characters/command/02-red-cup.png)<br>红杯咖啡 · 待机 | [![Command 思考中](characters/command/thinking.png)](characters/command/thinking.png)<br>思考中 | [![魁北克城](characters/command/03-quebec-city.png)](characters/command/03-quebec-city.png)<br>魁北克城 |
 | **Ergo** · 美国 | [![撑蕾丝阳伞](characters/ergo/01-parasol.png)](characters/ergo/01-parasol.png)<br>撑蕾丝阳伞 | [![摘帽行礼](characters/ergo/02-greeting.png)](characters/ergo/02-greeting.png)<br>摘帽行礼 | [![河畔长廊](characters/ergo/03-river-veranda.png)](characters/ergo/03-river-veranda.png)<br>河畔长廊 |
 | **Inkling（墨灵）** · 美国 | [![手持笔记本](characters/inkling/01-notebook.png)](characters/inkling/01-notebook.png)<br>手持笔记本 | [![桌前查线索](characters/inkling/02-investigation.png)](characters/inkling/02-investigation.png)<br>桌前查线索 | [![雨夜书店](characters/inkling/03-bookshop.png)](characters/inkling/03-bookshop.png)<br>雨夜书店 |
+| **MAI** · 美国 | [![MAI · 正面待机](characters/mai/01-front.png)](characters/mai/01-front.png)<br>正面待机 | [![MAI · 思考中](characters/mai/02-thinking.png)](characters/mai/02-thinking.png)<br>思考中 | [![MAI · 指尖之间](characters/mai/03-between-fingertips.png)](characters/mai/03-between-fingertips.png)<br>指尖之间 |
 
 ## Q 版与三视图
 
@@ -17,8 +18,9 @@
 | Command | [正面](characters/command/chibi/front.png) | [补绘参考](characters/command/turnarounds/adult.png) | [补绘参考](characters/command/turnarounds/chibi.png) |
 | Inkling | [正面](characters/inkling/chibi/front.png) | [补绘参考](characters/inkling/turnarounds/adult.png) | [补绘参考](characters/inkling/turnarounds/chibi.png) |
 | Ergo | [正面](characters/ergo/chibi/front.png) | [补绘参考](characters/ergo/turnarounds/adult.png) | [补绘参考](characters/ergo/turnarounds/chibi.png) |
+| MAI | [正面](characters/mai/chibi/front.png) | 暂缺 | 暂缺 |
 
-Ergo 的撑伞、行礼立绘和四位角色的 Q 版正面图取自雅集 AI 娘 9.5.0。Inkling 的[原始设定稿](characters/inkling/design.png)另附正、侧、背三面及配饰细节。标为“补绘参考”的图依据定稿生成，侧背面服饰细节含推想，绘制时以角色定稿为准。目录命名参考 [ai-girls 素材档案](https://github.com/shuaizenge/ai-girls)。
+Ergo 的撑伞、行礼立绘和前四位角色的 Q 版正面图取自雅集 AI 娘 9.5.0。MAI 的立绘和 Q 版取自 9.7.6，另有[工作中立绘](characters/mai/working.png)。Inkling 的[原始设定稿](characters/inkling/design.png)另附正、侧、背三面及配饰细节。标为“补绘参考”的图依据定稿生成，侧背面服饰细节含推想，绘制时以角色定稿为准。目录命名参考 [ai-girls 素材档案](https://github.com/shuaizenge/ai-girls)。
 
 ## 设计灵感
 
@@ -26,12 +28,13 @@ Ergo 的撑伞、行礼立绘和四位角色的 Q 版正面图取自雅集 AI �
 - **Command** 的红色纸杯来自加拿大人爱喝的 Tim Hortons double-double 咖啡。手捧咖啡、戴着无框眼镜的她，取的是一位优雅知性的企业家形象。
 - **Ergo** 的灵感来自 ZipZipPipe 笔下的千问娘。小紫从这位中国大小姐联想到一位美国南方姑娘，为她配上宽檐帽、层叠长裙和蕾丝阳伞。[ZipZipPipe 的《AI娘化》](https://www.pixiv.net/en/artworks/148186519)
 - **Inkling（墨灵）** 喜欢读推理小说。揭晓凶手之前，她总想先把自己的推断写下来。钥匙形发夹与笔记本封面的锁孔相呼应。
+- **MAI** 是微软 AI 的拟人角色。小紫设计她时参考了 Windows XP 娘（XPたん）。在雅集的故事里，退役的 Windows 娘们合在一起，成了今天的 MAI。横屏壁纸《指尖之间》里，MAI 和 XP 娘隔着水光向彼此伸手。[OSたん · 日语维基百科](https://ja.wikipedia.org/wiki/OS%E3%81%9F%E3%82%93)
 
 ## 署名与许可
 
-本仓库图片采用 [知识共享「署名－非商业性使用－相同方式共享」4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。欢迎在非商业作品中分享或改编。使用时请保留署名、作品来源与许可链接；如有修改，请注明改动，并以相同许可分享改编作品。
+本仓库图片的原创部分采用 [知识共享「署名－非商业性使用－相同方式共享」4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。Windows XP 娘等第三方角色与标识的权利归原权利人。欢迎在非商业作品中分享或改编。使用时请保留署名、作品来源与许可链接；如有修改，请注明改动，并以相同许可分享改编作品。
 
-Sakana、Command 和 Ergo 可沿用下方第一种署名，替换角色名即可。Inkling 请用第二种。
+Sakana、Command、Ergo 和 MAI 可沿用下方第一种署名，替换角色名即可。Inkling 请用第二种。
 
 > Sakana · 雅集（Yaji），角色设计：小紫（@SumireY）。[图片来源](https://github.com/xtding233/yaji-illustration) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
