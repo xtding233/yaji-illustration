@@ -19,10 +19,10 @@
 | Command | [正面](characters/command/chibi/front.png) | [补绘参考](characters/command/turnarounds/adult.png) | [补绘参考](characters/command/turnarounds/chibi.png) |
 | Inkling | [正面](characters/inkling/chibi/front.png) | [补绘参考](characters/inkling/turnarounds/adult.png) | [补绘参考](characters/inkling/turnarounds/chibi.png) |
 | Ergo | [正面](characters/ergo/chibi/front.png) | [补绘参考](characters/ergo/turnarounds/adult.png) | [补绘参考](characters/ergo/turnarounds/chibi.png) |
-| MAI | [正面](characters/mai/chibi/front.png) | 暂缺 | 暂缺 |
+| MAI | [正面](characters/mai/chibi/front.png) | [补绘参考](characters/mai/turnarounds/adult.png) | [补绘参考](characters/mai/turnarounds/chibi.png) |
 | Siri | [正面](characters/siri/chibi/front.png) | 暂缺 | 暂缺 |
 
-Ergo 的撑伞、行礼立绘和前四位角色的 Q 版正面图取自雅集 AI 娘 9.5.0。MAI 的立绘和 Q 版取自 9.7.6，另有[工作中立绘](characters/mai/working.png)。Siri 的立绘和 Q 版取自 9.7.7，另有[工作中立绘](characters/siri/working.png)。Inkling 的[原始设定稿](characters/inkling/design.png)另附正、侧、背三面及配饰细节。标为“补绘参考”的图依据定稿生成，侧背面服饰细节含推想，绘制时以角色定稿为准。目录命名参考 [ai-girls 素材档案](https://github.com/shuaizenge/ai-girls)。
+Ergo 的撑伞、行礼立绘和前四位角色的 Q 版正面图取自雅集 AI 娘 9.5.0。MAI 的立绘和 Q 版正面图取自 9.7.6，另有[工作中立绘](characters/mai/working.png)。Siri 的立绘和 Q 版取自 9.7.7，另有[工作中立绘](characters/siri/working.png)。Inkling 的[原始设定稿](characters/inkling/design.png)另附正、侧、背三面及配饰细节。标为“补绘参考”的图依据定稿生成，侧背面服饰细节含推想，绘制时以角色定稿为准。目录命名参考 [ai-girls 素材档案](https://github.com/shuaizenge/ai-girls)。
 
 ## 设计灵感
 
