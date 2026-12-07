@@ -23,6 +23,14 @@ SELENE 与 Artemis 中，ChatGPT 娘、Claude 娘和 Gemini 娘由 @ZipZipPipe �
 |:---:|:---:|
 | [![深夜开黑](wallpapers/late-night-gaming.png)](wallpapers/late-night-gaming.png)<br>1672 × 941<br>Inkling 和 Sakana 由 SumireY @ Yaji 设计，Llama、Grok 和 GLM 由 @ZipZipPipe 设计。 | [![漫展这一天](wallpapers/convention-day.jpg)](wallpapers/convention-day.jpg)<br>3840 × 2160 |
 
+### AI娘摇滚之夜
+
+[<img src="wallpapers/neon-rock.webp" alt="AI娘摇滚之夜" width="640">](wallpapers/neon-rock.webp)
+
+霓虹灯下，Gemini 娘拿起麦克风，ChatGPT 娘弹电吉他，DeepSeek 娘弹贝斯，Claude 娘在后方举起手。原图 3840 × 2834。
+
+ChatGPT 娘、Claude 娘和 Gemini 娘由 @ZipZipPipe 设计。DeepSeek 娘的原始角色「溟月」由上善无形创作，女仆版由 @ZipZipPipe 二次设计。
+
 ## DeepSeek 娘航天壁纸
 
 | 桌面壁纸 | 手机壁纸 |
