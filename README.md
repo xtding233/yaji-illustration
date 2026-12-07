@@ -23,6 +23,16 @@ SELENE 与 Artemis 中，ChatGPT 娘、Claude 娘和 Gemini 娘由 @ZipZipPipe �
 |:---:|:---:|
 | [![深夜开黑](wallpapers/late-night-gaming.png)](wallpapers/late-night-gaming.png)<br>1672 × 941<br>Inkling 和 Sakana 由 SumireY @ Yaji 设计，Llama、Grok 和 GLM 由 @ZipZipPipe 设计。 | [![漫展这一天](wallpapers/convention-day.jpg)](wallpapers/convention-day.jpg)<br>3840 × 2160 |
 
+## DeepSeek 娘航天壁纸
+
+| 桌面壁纸 | 手机壁纸 |
+|:---:|:---:|
+| [<img src="wallpapers/deepseek-orbit-desktop.png" alt="DeepSeek 娘航天壁纸桌面版" width="480">](wallpapers/deepseek-orbit-desktop.png)<br>3200 × 2000 | [<img src="wallpapers/deepseek-orbit-mobile.png" alt="DeepSeek 娘航天壁纸手机锁屏版" width="180">](wallpapers/deepseek-orbit-mobile.png)<br>1080 × 2340 |
+
+构图与配色参考奥列格·萨沃斯秋克和鲍里斯·乌斯片斯基的《12·IV·1961》。[原海报档案](https://russianposter.ru/poster.php?rid=700105263000000)
+
+DeepSeek 娘的女仆版由 @ZipZipPipe 基于上善无形的原创角色「溟月」设计。本套壁纸由雅集以该角色为参考，用 Codex 生成航天造型。[角色来源](https://www.36kr.com/p/3947452108789632)
+
 ## Q 版与三视图
 
 | 角色 | Q 版正面 | 正常比例三视图 | Q 版三视图 |
