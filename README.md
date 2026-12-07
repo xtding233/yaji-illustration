@@ -17,6 +17,8 @@
 |:---:|:---:|
 | [<img src="wallpapers/selene.png" alt="SELENE" width="480">](wallpapers/selene.png)<br>**SELENE** · 3200 × 2000<br>构图致敬 Artemis II 的海报。[NASA 的 Artemis II 任务页](https://www.nasa.gov/mission/artemis-ii/) | [<img src="wallpapers/artemis.png" alt="Artemis" width="180">](wallpapers/artemis.png)<br>**Artemis** · 941 × 1672 |
 
+SELENE 与 Artemis 中，ChatGPT 娘、Claude 娘和 Gemini 娘由 @ZipZipPipe 设计，Command 娘由 SumireY @ Yaji 设计。
+
 | 深夜开黑 | 漫展这一天 |
 |:---:|:---:|
 | [![深夜开黑](wallpapers/late-night-gaming.png)](wallpapers/late-night-gaming.png)<br>1672 × 941 | [![漫展这一天](wallpapers/convention-day.jpg)](wallpapers/convention-day.jpg)<br>3840 × 2160 |
