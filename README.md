@@ -21,7 +21,7 @@ SELENE 与 Artemis 中，ChatGPT 娘、Claude 娘和 Gemini 娘由 @ZipZipPipe �
 
 | 深夜开黑 | 漫展这一天 |
 |:---:|:---:|
-| [![深夜开黑](wallpapers/late-night-gaming.png)](wallpapers/late-night-gaming.png)<br>1672 × 941 | [![漫展这一天](wallpapers/convention-day.jpg)](wallpapers/convention-day.jpg)<br>3840 × 2160 |
+| [![深夜开黑](wallpapers/late-night-gaming.png)](wallpapers/late-night-gaming.png)<br>1672 × 941<br>Inkling 和 Sakana 由 SumireY @ Yaji 设计，Llama、Grok 和 GLM 由 @ZipZipPipe 设计。 | [![漫展这一天](wallpapers/convention-day.jpg)](wallpapers/convention-day.jpg)<br>3840 × 2160 |
 
 ## Q 版与三视图
 
