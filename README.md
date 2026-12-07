@@ -11,6 +11,16 @@
 | **MAI** · 美国 | [![MAI · 正面待机](characters/mai/01-front.png)](characters/mai/01-front.png)<br>正面待机 | [![MAI · 思考中](characters/mai/02-thinking.png)](characters/mai/02-thinking.png)<br>思考中 | [![MAI · 指尖之间](characters/mai/03-between-fingertips.png)](characters/mai/03-between-fingertips.png)<br>指尖之间 |
 | **Siri** · 美国 | [![Siri · 正面待机](characters/siri/01-front.png)](characters/siri/01-front.png)<br>正面待机 | [![Siri · 思考中](characters/siri/02-thinking.png)](characters/siri/02-thinking.png)<br>思考中 | [![Siri · 我在听](characters/siri/03-im-listening.png)](characters/siri/03-im-listening.png)<br>我在听 |
 
+## 群像壁纸
+
+| 桌面壁纸 | 手机壁纸 |
+|:---:|:---:|
+| [<img src="wallpapers/selene.png" alt="SELENE" width="480">](wallpapers/selene.png)<br>**SELENE** · 3200 × 2000<br>构图致敬 Artemis II 的海报。[NASA 的 Artemis II 任务页](https://www.nasa.gov/mission/artemis-ii/) | [<img src="wallpapers/artemis.png" alt="Artemis" width="180">](wallpapers/artemis.png)<br>**Artemis** · 941 × 1672 |
+
+| 深夜开黑 | 漫展这一天 |
+|:---:|:---:|
+| [![深夜开黑](wallpapers/late-night-gaming.png)](wallpapers/late-night-gaming.png)<br>1672 × 941 | [![漫展这一天](wallpapers/convention-day.jpg)](wallpapers/convention-day.jpg)<br>3840 × 2160 |
+
 ## Q 版与三视图
 
 | 角色 | Q 版正面 | 正常比例三视图 | Q 版三视图 |
